@@ -1,0 +1,11 @@
+body {
+  font-family: sans-serif;
+  background: #eef;
+  padding: 20px;
+}
+h1, h2 {
+  margin-bottom: 8px;
+}
+ul {
+  margin-bottom: 15px;
+}
